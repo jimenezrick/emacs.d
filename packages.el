@@ -221,6 +221,8 @@
   :hook (emacs-startup . global-jinx-mode)
   :bind ([remap ispell-word] . jinx-correct))
 
+;; TODO: use built-in mode with Emacs 31
+;; https://rahuljuliato.com/posts/markdown-ts-mode-emacs-31
 (use-package markdown-mode
   :commands
   (markdown-mode gfm-mode)
@@ -250,7 +252,6 @@
   (eww-search-prefix "https://duckduckgo.com/lite/?q="))
 
 (use-package exec-path-from-shell
-  :if window-system
   :config
   (exec-path-from-shell-initialize)
   (exec-path-from-shell-copy-env "SSH_AUTH_SOCK"))
@@ -364,6 +365,9 @@
 (use-package jupyter
   :disabled)
 
+;; TODO: Enable with Emacs 31
+;; (treesit-auto-install-grammar 'always)
+;; (treesit-enabled-modes t)
 (use-package treesit-auto
   :custom
   (treesit-auto-install t)
@@ -471,6 +475,7 @@
                    ("*annotations*"              :select nil :align right)
                    ("*eldoc*"                    :select nil :align t)
                    ("*Flycheck errors*"          :select nil :align t)
+                   ("*OpenCode Go*"              :select t   :align below)
                    ("*ChatGPT*"                  :select t   :align below)))
   :config
   (shackle-mode))
@@ -496,6 +501,7 @@
      "\\*annotations\\*"
      "\\*eldoc\\*"
      "\\*Flycheck errors\\*"
+     "\\*OpenCode Go\\*"
      "\\*ChatGPT\\*"))
   :config
   (popper-mode)
@@ -513,7 +519,6 @@
 
 (use-package eldoc-box
   :if window-system
-  :after eldoc
   :custom
   (eldoc-box-lighter t)
   (eldoc-box-only-multi-line t)
