@@ -450,6 +450,9 @@
 
 (use-package literate-calc-mode)
 
+(use-package diff-review
+  :vc (:url "https://github.com/xiaoxinghu/diff-review" :rev :newest))
+
 (use-package annotate
   :config
   (add-hook 'after-init-hook #'annotate-mode))
