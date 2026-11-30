@@ -118,9 +118,14 @@
   (flycheck-annotate-background t)
   :config
   (flycheck-add-next-checker 'python-mypy 'python-pyright 'append)
-  :hook ((after-init . global-flycheck-mode)
-         (after-init . global-flycheck-annotate-mode)
-         (after-init . global-flycheck-eglot-mode)))
+  :hook ((after-init . global-flycheck-mode)))
+         ;; TODO: try?
+         ;; (after-init . global-flycheck-annotate-mode)
+         ;; (after-init . global-flycheck-eglot-mode)))
+
+(use-package flyover
+  :after flycheck
+  :hook (flycheck-mode . flyover-mode))
 
 (use-package company
   :custom
