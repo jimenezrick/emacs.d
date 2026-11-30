@@ -22,7 +22,9 @@
 (use-package kubernetes-evil
   :after kubernetes)
 
-(use-package kubed)
+(use-package kubel
+  :after (vterm)
+  :config (kubel-vterm-setup))
 
 (use-package es-mode)
 
