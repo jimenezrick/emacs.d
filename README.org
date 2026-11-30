@@ -1,5 +1,8 @@
 [[./logos/gnu_color.svg]]
 
+* Evil Mode
+Use =C-z= to toggle Emacs state.
+
 * Elisp Mode
 - Start REPL with =ielm=.
 - Execute expression in mini-buffer with =M-:=.
@@ -89,5 +92,10 @@ write-ghc-environment-files: always
 - Use =C-u= before =claude-code-transient= to pass context.
 - Enable ~plan mode~ with double ~shift-tab~: https://claudelog.com/mechanics/plan-mode/
 
+* MacOS
+Install with homebrew: https://github.com/d12frosted/homebrew-emacs-plus
+Use the ~macos~ git branch.
+
 * TODO
 - Use ~*-ts-mode~ in all the hooks for language modes.
+- When Emacs is started in daemon mode, the =window-system= guard will always be nil.
