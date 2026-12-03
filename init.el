@@ -1,8 +1,3 @@
-(add-to-list 'load-path (expand-file-name "user-lisp" user-emacs-directory)) ; TODO: Automatic in Emacs 31.1
-(require 'utils)
-(require 'commands)
-(require 'gptel-ask)
-
 (load (expand-file-name "repos" user-emacs-directory))
 (load (expand-file-name "settings" user-emacs-directory))
 (load (expand-file-name "gc" user-emacs-directory))
@@ -39,6 +34,11 @@
 (load (expand-file-name "packages/rust" user-emacs-directory))
 (load (expand-file-name "packages/sql" user-emacs-directory))
 (load (expand-file-name "packages/themes" user-emacs-directory))
+
+;; Load from user-lisp/
+(require 'utils)
+(require 'commands)
+(require 'gptel-ask)
 
 ;; Post-install setup
 (when (bound-and-true-p fresh-install)
