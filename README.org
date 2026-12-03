@@ -42,7 +42,6 @@ Use =C-z= to toggle Emacs state.
 * Spelling
 - Correct closest misspelled word with =z ==.
 - Change language with =jinx-languages=.
-- Enable ~text-mode~ to check the grammar with ~languagetool~ (run first =systemctl start languagetool.service=).
 
 * Tree-Sitter
 - Highlight nodes of the code with =tree-sitter-query-builder=. You can see the full code structure with =tree-sitter-debug-mode=. Highlight query example for Python:

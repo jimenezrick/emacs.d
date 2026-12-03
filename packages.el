@@ -403,14 +403,6 @@
   (occult-indicator "§")
   (occult-auto-reveal 'expand))
 
-(use-package flycheck-languagetool
-  :disabled
-  ;; The service needs to be started first with:
-  ;; systemctl start languagetool.service
-  :custom
-  (flycheck-languagetool-server-jar "/usr/share/java/languagetool/languagetool-server.jar")
-  :hook (text-mode . flycheck-languagetool-setup))
-
 (use-package reformatter)
 
 (use-package yasnippet
