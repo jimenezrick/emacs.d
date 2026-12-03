@@ -1,3 +1,5 @@
+(require 'gptel)
+
 (add-to-list 'gptel-directives '(grammar-fix .
 "Improve the given text correcting the grammar and spelling but keeping
 as many original words as possible and conveying the original message.") t)
