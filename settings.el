@@ -1,3 +1,5 @@
+(setq-default warning-suppress-log-types '((files missing-lexbind-cookie)))
+
 (setq-default
  use-short-answers t
  inhibit-startup-screen t

@@ -13,6 +13,9 @@
 /projects
 /projectile-bookmarks.eld
 /projectile.cache
+/projectile-frecency.eld
 /tree-sitter/
 /recentf
 /annotations
+/user-lisp/*.elc
+/user-lisp/.user-lisp-autoloads.el
