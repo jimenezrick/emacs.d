@@ -14,7 +14,7 @@
   (gptel-make-openai "llama-cpp"
     :stream t
     :protocol "http"
-    :host "localhost:8080"
+    :host "localhost:9931"
     :models '(local-model)) ; Ignored
   ;; See: https://github.com/karthink/gptel/issues/1547
   (defvar-local my-opencode-session-id nil)
