@@ -519,7 +519,7 @@
   (eldoc-box-only-multi-line t)
   (eldoc-box-clear-with-C-g t)
   :config
-  (add-hook 'eldoc-mode-hook #'eldoc-box-hover-at-point-mode))
+  (add-hook 'eldoc-mode-hook #'eldoc-box-hover-mode))
 
 (use-package mu4e
   :vc (:url "https://github.com/djcb/mu" :rev "v1.12.12" :lisp-dir "mu4e")
